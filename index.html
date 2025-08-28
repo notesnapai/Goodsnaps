@@ -1,11 +1,44 @@
 <!doctype html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>GoodCards MVP</title>
-  </head>
-  <body style="font-family:sans-serif; text-align:center; padding:40px;">
-    <h1>🚀 GoodCards ist live!</h1>
-    <p>Hier entsteht dein KI-Tool, das Notizen in Zusammenfassungen & Karteikarten verwandelt.</p>
-  </body>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <title>GoodCards – Von Notizen zu Karteikarten</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin:0; background:#0b1220; color:#f5f5f5; }
+    header { text-align:center; padding:60px 20px; }
+    h1 { font-size:48px; margin-bottom:10px; }
+    p.lead { font-size:20px; opacity:0.9; }
+    .btn { display:inline-block; margin-top:20px; padding:14px 22px; border-radius:8px; background:#56a0ff; color:white; text-decoration:none; }
+    section { max-width:900px; margin:0 auto; padding:40px 20px; }
+    .steps { display:flex; gap:20px; flex-wrap:wrap; justify-content:center; }
+    .step { background:#16233f; padding:20px; border-radius:10px; flex:1 1 250px; text-align:center; }
+    form { margin-top:20px; }
+    input[type="email"] { padding:10px; border-radius:6px; border:1px solid #ccc; width:220px; }
+    button { padding:10px 18px; border:none; border-radius:6px; background:#56a0ff; color:white; cursor:pointer; }
+    footer { text-align:center; padding:20px; font-size:14px; opacity:0.7; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🚀 GoodCards</h1>
+    <p class="lead">Von deinen Notizen zu Karteikarten – in Sekunden.</p>
+    <form action="https://formspree.io/f/mwkggqye" method="POST">
+      <input type="email" name="email" placeholder="Deine E-Mail" required>
+      <button type="submit">Für Beta anmelden</button>
+    </form>
+  </header>
+
+  <section>
+    <h2 style="text-align:center;">So funktioniert’s</h2>
+    <div class="steps">
+      <div class="step">📄 PDF aus GoodNotes exportieren</div>
+      <div class="step">✍️ KI erstellt Zusammenfassungen</div>
+      <div class="step">🃏 Automatisch Karteikarten generiert</div>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 GoodCards – Dein KI-Lernhelfer
+  </footer>
+</body>
 </html>
